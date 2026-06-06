@@ -1,0 +1,21 @@
+{
+  "name": "school-manager-mg",
+  "version": "2.1.0",
+  "description": "SCHOOL MANAGER MG — Application de gestion scolaire premium (Madagascar) — Hono + PWA offline-ready (Vercel deployment)",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required — Vercel handles api/ and public/ automatically'",
+    "deploy": "vercel --prod",
+    "deploy:preview": "vercel"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vercel/node": "^3.2.0",
+    "typescript": "^5.4.0",
+    "vercel": "^37.0.0"
+  }
+}
